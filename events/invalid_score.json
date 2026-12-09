@@ -1,0 +1,6 @@
+{
+  "student_id": "SV002",
+  "courses": [
+    { "name": "Cloud Computing", "credits": 3, "score": 12 }
+  ]
+}

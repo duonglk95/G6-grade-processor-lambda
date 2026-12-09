@@ -1,0 +1,9 @@
+{
+  "student_id": "SV001",
+  "courses": [
+    { "name": "Cloud Computing", "credits": 3, "score": 8.5 },
+    { "name": "Databases", "credits": 3, "score": 7.0 },
+    { "name": "Academic English", "credits": 2, "score": 9.0 },
+    { "name": "Statistics", "credits": 2, "score": 4.5 }
+  ]
+}
